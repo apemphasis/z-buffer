@@ -1,5 +1,7 @@
 # Z-Buffer Algorithm Visualization
 
+<img width="1919" height="1027" alt="image" src="https://github.com/user-attachments/assets/ddbf4031-1218-4201-8543-4d438b4a41e2" />
+
 ## Description
 Данный проект представляет собой интерактивное веб-приложение для визуализации работы алгоритма Z-буфера (алгоритма удаления невидимых поверхностей). 
 Проект реализован полностью на чистом стеке (Vanilla HTML, CSS и JavaScript) без использования тяжеловесных фреймворков. 
