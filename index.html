@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Алгоритм z-буффера</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="loader">
+        <label>Загрузка...</label>
+    </div>
+    <div class="message-box">
+        
+    </div>
+    <div class="clmn">
+        <label style="font-weight: 800; margin-top: 10px;">Алгоритм z-буффера</label>
+        <div class="field-form">
+            <input type="number" name="fieldX" id="fieldX" class="field-input" value="200">
+            <label>&nbsp x &nbsp</label>
+            <input type="number" name="fieldY" id="fieldY" class="field-input" value="200">
+        </div>
+
+        <div class="field-wrapper">
+        </div>
+
+        <div class="field-controls-wrapper">
+            <div class="field-btn perform-btn">
+                <label>Выполнить</label>
+            </div>
+            <div class="field-btn clear-btn">
+                <label>Очистить</label>
+            </div>
+        </div>
+    </div>
+
+    <div class="clmn figure-wrapper">
+        <label style="font-weight: 600;">Полигоны</label>
+
+        <div class="figure-list-wrapper">
+            
+        </div>
+
+        <label class="no-figures">Добавьте первый полигон</label>
+        <div class="field-btn add-fig-btn">
+            <label>Добавить полигон</label>
+        </div>
+    </div>
+    <script src="./main.js"></script>
+</body>
+</html>
